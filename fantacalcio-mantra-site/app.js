@@ -1,0 +1,1 @@
+console.log('Fantacalcio App Ready');
